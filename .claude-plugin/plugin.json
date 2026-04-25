@@ -1,0 +1,21 @@
+{
+  "name": "matous-toolkit",
+  "version": "1.0.0",
+  "description": "Matouš's Claude Code toolkit — opinionated commands, agents, output styles, and rules for Next.js + Supabase + Vercel + PPC marketing workflows.",
+  "author": {
+    "name": "Matouš Nový",
+    "email": "marketing.matous@gmail.com"
+  },
+  "repository": "https://github.com/marketingmatous-ai/matous-toolkit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "next.js",
+    "supabase",
+    "vercel",
+    "ppc",
+    "marketing",
+    "czech",
+    "tdd",
+    "code-review"
+  ]
+}
